@@ -3,182 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<title>Airanis: above the clouds, under your roof</title>
-<meta name="description" content="Airanis is an open-source, self-hosted AI assistant platform for the household: local models, tools, memory and accounts. Work in progress.">
-<link rel="icon" href="img/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<link rel="alternate" hreflang="fr" href="fr/">
+<title>FINAL FANTASY RESONANCE Demo Save Transfer - Move Chapter One Progress to the Full PC Release</title>
+<meta name="description" content="Windows PC troubleshooting guide for FINAL FANTASY RESONANCE demo save transfer. Carry your chapter-one demo progress into the full PC release with clear steps, backup advice, save file locations, Steam Cloud notes, and fixes for common import problems.">
+<meta name="keywords" content="2026, demo progress, demo save transfer, demo saves, final fantasy resonance, game guide, game saves, jrpg, pc gaming, save backup, save data, save files, save import, square enix, steam cloud, troubleshooting, windows">
+<meta name="author" content="final-fantasy-resonance-demo-save-transfer">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f1b33">
+<link rel="canonical" href="https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="final-fantasy-resonance-demo-save-transfer">
+<meta property="og:title" content="FINAL FANTASY RESONANCE Demo Save Transfer - Move Chapter One Progress to the Full PC Release">
+<meta property="og:description" content="A plain-English Windows guide for carrying FINAL FANTASY RESONANCE demo saves into the full PC release, including backup steps and troubleshooting.">
+<meta property="og:url" content="https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FINAL FANTASY RESONANCE Demo Save Transfer">
+<meta name="twitter:description" content="Windows PC troubleshooting guide for moving chapter-one demo progress into the full PC release of FINAL FANTASY RESONANCE.">
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="img/logo.svg" alt="" width="30" height="30">Airanis</a>
-    <nav class="top" aria-label="Main">
-      <a href="#what">Overview</a>
-      <a href="#screens">Screens</a>
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#principles">Principles</a>
-      <a href="#status">Status</a>
-      <a href="#contact">Contact</a>
-      <a class="go" href="install-app.html">Android app</a>
-      <a class="go" href="install-web.html">Web app</a>
-      <a class="go" href="install-server.html">Home server</a>
-      <a href="fr/" hreflang="fr" lang="fr">Français</a>
-    </nav>
-  </div>
-</header>
+<body style="margin:0; padding:0; background:#f4f2f9; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#241f33; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-<main>
-<div class="hero">
-  <div class="wrap">
-    <div>
-      <span class="wip">Work in progress</span>
-      <h1>Above the clouds, <span>under your roof.</span></h1>
-      <p class="lead">Your household's AI, on your own hardware. Airanis is an open-source, self-hosted assistant platform: a chat app, tools, memory and
-        accounts for everyone at home, running on a local model. Your conversations and your data stay home.</p>
-      <p class="note">Trial version, provided without warranty (<a href="legal.html#disclaimer">read this first</a>). Free software under the Apache-2.0 licence.</p>
-      <p><a class="button" href="install-app.html#install">Download the Android app</a></p>
-    </div>
-    <figure>
-      <img src="img/phone-en.svg" alt="The Airanis Android app: the assistant reads a shared shopping list, then sets a reminder and saves a memory." width="300" height="600">
-      <figcaption>Illustration of the Android app</figcaption>
-    </figure>
+<div style="background:linear-gradient(135deg,#2b2247 0%,#4a2f6b 55%,#7a2d63 100%); padding:56px 20px 48px 20px;">
+  <div style="max-width:900px; margin:0 auto; text-align:center;">
+    <h1 style="margin:0 0 18px 0; font-size:2.15rem; line-height:1.25; font-weight:800; color:#ffffff; letter-spacing:-0.4px;">💾 final-fantasy-resonance-demo-save-transfer - Move Chapter One Progress to Full Release</h1>
+    <p style="margin:0 auto 30px auto; max-width:680px; font-size:1.05rem; color:#e6ddf5;">A Windows PC troubleshooting guide for carrying your FINAL FANTASY RESONANCE chapter-one demo progress into the full PC release.</p>
+    <a href="https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases" style="display:inline-block; padding:17px 42px; background:linear-gradient(135deg,#ff7a3d 0%,#e4386f 100%); color:#ffffff; text-decoration:none; font-size:1.1rem; font-weight:700; border-radius:14px; box-shadow:0 12px 26px rgba(0,0,0,0.28); letter-spacing:0.2px;">⬇️ Get the Download</a>
+    <p style="margin:20px 0 0 0; font-size:0.9rem; color:#c9b9e4;">Visit this link to download the application.</p>
   </div>
 </div>
 
-<section id="what">
-  <div class="wrap">
-    <h2>What it does</h2>
-    <p class="intro">An assistant you can give to the whole family, without sending anything to a cloud AI.</p>
-    <div class="grid three">
-      <div class="card"><h3>Chat on a local model</h3><p>Streamed answers from a model running on your own GPU (Ollama), with photos and files.</p></div>
-      <div class="card"><h3>Tools</h3><p>Any MCP server, plus small Python extensions for tools that need to know who is asking.</p></div>
-      <div class="card"><h3>Memory you control</h3><p>It remembers what matters, finds it by meaning, and lets you list, correct or delete every memory. Per person, or shared by a group such as the family.</p></div>
-      <div class="card"><h3>Accounts and profiles</h3><p>Sign-in through your own identity provider. Admin, user and child profiles decide who sees which tools and mini-apps.</p></div>
-      <div class="card"><h3>Shared, when you want</h3><p>Projects, shared spaces and groups for the household. Ask the assistant by email, too.</p></div>
-      <div class="card"><h3>Apps you can make yours</h3><p>An Android app and the library to build your own: your name, logo, menus and mini-apps, without forking.</p></div>
-    </div>
-  </div>
-</section>
+<main style="max-width:900px; margin:0 auto; padding:40px 20px 60px 20px;">
 
-<section id="screens">
-  <div class="wrap">
-    <h2>A closer look</h2>
-    <p class="intro">Mock-ups of the Android app. Names and content are fictitious.</p>
-    <div class="gallery">
-      <figure><a href="img/family-en.svg"><img src="img/family-en.svg" alt="A family group chat: Lucie asks @airanis about Saturday's weather, the assistant answers and adds the kite to the shared list." width="300" height="600" loading="lazy"></a><figcaption><strong>Family chats</strong>Ask the assistant inside a group conversation with @airanis.</figcaption></figure>
-      <figure><a href="img/email-en.svg"><img src="img/email-en.svg" alt="An email to the assistant asking for a dinner idea, and the assistant's reply." width="300" height="600" loading="lazy"></a><figcaption><strong>By email</strong>Write to the assistant's address; the answer comes by mail and in the app.</figcaption></figure>
-      <figure><a href="img/image-en.svg"><img src="img/image-en.svg" alt="The assistant draws a birthday card with a dinosaur and a cake using an MCP image tool." width="300" height="600" loading="lazy"></a><figcaption><strong>Any MCP tool</strong>Here an image generator, running on your own GPU.</figcaption></figure>
-      <figure><a href="img/assistant-en.svg"><img src="img/assistant-en.svg" alt="Voice assistant mode: the user asks for a 12-minute pasta timer and the timer starts." width="300" height="600" loading="lazy"></a><figcaption><strong>Assistant mode</strong>Hands-free: speak, it answers aloud. Speech recognition and voices run on your server.</figcaption></figure>
-    </div>
-  </div>
-</section>
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">🎯 What This Guide Helps You Do</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">If you played the FINAL FANTASY RESONANCE demo on Windows PC and finished chapter one, you probably do not want to start the full game from a blank slate. This guide walks you through the whole process of finding your demo save files, backing them up safely, and moving that progress into the full PC release.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Everything here is written for someone who has never opened a game folder before. You do not need programming knowledge, a code editor, or any special tools. Every step is described in plain language, with the exact Windows menus and file locations you will encounter.</p>
+    <p style="margin:0; font-size:1rem;">The guide also covers the problems that most commonly stop a transfer from working: save files that the full release refuses to read, Steam Cloud overwriting the wrong data, mismatched folder names, hidden files that never appear in File Explorer, and copies that land in the wrong account folder.</p>
+  </section>
 
-<section id="features">
-  <div class="wrap">
-    <h2>Included features</h2>
-    <p class="intro">Built into the app and the server, nothing to install. Screenshots of the example app; names and content are fictitious.</p>
-    <div class="gallery three">
-      <figure><a href="img/feature-interpreter-en.webp"><img src="img/feature-interpreter-en.webp" alt="The interpreter: English and Spanish buttons, three turns of a conversation translated both ways." width="270" height="585" loading="lazy"></a><figcaption><strong>Interpreter</strong>Two people, two languages, one phone. The phone's own speech recognition and voices by default; translation by your model.</figcaption></figure>
-      <figure><a href="img/feature-tasks-en.webp"><img src="img/feature-tasks-en.webp" alt="The task list: four tasks to do, one done." width="270" height="585" loading="lazy"></a><figcaption><strong>Tasks</strong>A list kept on the phone, which the assistant can read and fill: “add bread to my tasks”.</figcaption></figure>
-      <figure><a href="img/feature-calendar-en.webp"><img src="img/feature-calendar-en.webp" alt="The calendar for December, with a dentist appointment and a swimming lesson today." width="270" height="585" loading="lazy"></a><figcaption><strong>Calendar</strong>Your appointments, on the phone and to the assistant: “what do I have on Friday?” It follows the calendars you already use (an iCalendar link from Proton, Google, Nextcloud…) and publishes yours for other apps.</figcaption></figure>
-      <figure><a href="img/feature-reminders-en.webp"><img src="img/feature-reminders-en.webp" alt="Reminders: call the garage, a wake-up alarm, watering the plants done." width="270" height="585" loading="lazy"></a><figcaption><strong>Reminders and alarms</strong>Said in plain words, they ring at the right time, even offline.</figcaption></figure>
-      <figure><a href="img/feature-widgets-en.webp"><img src="img/feature-widgets-en.webp" alt="An answer about a running week with figures and a bar chart of kilometres per day." width="270" height="585" loading="lazy"></a><figcaption><strong>Widgets</strong>Tools give tables, charts, figures, lists or maps; the app draws them under the answer.</figcaption></figure>
-      <figure><a href="img/feature-music-en.webp"><img src="img/feature-music-en.webp" alt="Chord shapes for C, G, Am and F as a tablature, and a metronome at 80 bpm." width="270" height="585" loading="lazy"></a><figcaption><strong>Music</strong>A metronome and a tuner on the phone (a USB audio interface works too), a recorder whose takes go to your tools, tablatures read, transposed or moved to another tuning, chord shapes.</figcaption></figure>
-    </div>
-    <div class="grid three mt">
-      <div class="card"><h3>Ask by email</h3><p>The assistant has its own address. Write from an address you registered, with the trigger word, and the answer comes back by mail and in the app. Only senders your mail server has verified are heard; the rest waits aside.</p></div>
-      <div class="card"><h3>Scheduled tasks</h3><p>An instruction the assistant carries out on its own, once or every day or week: “every Monday at 7, the weather and my week”. It runs as you, with your tools, and you find each run in its conversation.</p></div>
-      <div class="card"><h3>Who is speaking</h3><p>With a voice recognition service on your server, the voice assistant knows which member of the household is talking. It learns a voice from a few sentences: “remember my voice, I am Lina”.</p></div>
-      <div class="card"><h3>Artifacts</h3><p>Pages, small apps, games and diagrams the assistant makes are kept with their versions. Open one, change it yourself or ask the assistant to; it stays private. If you want, publish it as a page on your own domain, behind your sign-in, with guest accounts that open only those pages.</p></div>
-      <div class="card"><h3>Vault</h3><p>Private files, encrypted on disk, opened with your code. Anything can be put in without opening it; a recovery key is given once.</p></div>
-      <div class="card wide"><h3>MCP servers included</h3><p>Web search and reading (SearXNG), weather, news, encyclopedia (Wikipedia, and Vikidia for children), maps, charts, geographic calculations, picture edits, Word, Excel and PowerPoint files, long documents read by chapter, shopping lists, music. Any other MCP server can be added.</p></div>
-    </div>
-    <p class="intro">Also included: the same app on a TV (Google TV, Android TV), signed in with a code and driven by the remote; and every file a tool made can be redone, as it was or asked again in a new chat.</p>
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <h2>How it fits together</h2>
-    <p class="intro">Five small services. Only the gateway is reachable from outside; it signs people in and passes
-      each request on with their identity. Everything else listens on the machine only.</p>
-    <figure class="diagram">
-      <a href="img/architecture-en.svg"><img src="img/architecture-en.svg" alt="Architecture: the Android app, web app and email reach a single gateway on your server. Behind it, the harness (with the local model and MCP tools), the store and the memory. An identity provider signs people in. No cloud AI, no telemetry." width="1000" height="560"></a>
-    </figure>
-    <div class="grid five mt">
-      <div class="card"><span class="tag">harness</span><h3>Harness</h3><p>The chat loop: model, tools, extensions, memory.</p></div>
-      <div class="card"><span class="tag">gateway</span><h3>Gateway</h3><p>The only public door: OIDC, profiles, routes.</p></div>
-      <div class="card"><span class="tag">store</span><h3>Store</h3><p>Conversations, files, sharing, push notifications.</p></div>
-      <div class="card"><span class="tag">memory</span><h3>Memory</h3><p>Semantic memory and documents, per person.</p></div>
-      <div class="card"><span class="tag">android</span><h3>Android</h3><p>The app, and the library to brand your own.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="principles">
-  <div class="wrap">
-    <h2>Principles</h2>
-    <div class="grid three">
-      <div class="card"><h3>Local first</h3><p>The model, the data and the memory run on hardware you own.</p></div>
-      <div class="card"><h3>No telemetry</h3><p>Nothing phones home. Dependencies are checked for it too.</p></div>
-      <div class="card"><h3>You hold the keys</h3><p>Your identity provider, your accounts. Admins need a second factor.</p></div>
-      <div class="card"><h3>Safe for children</h3><p>Child profiles see only the tools, mini-apps and routes you open to them.</p></div>
-      <div class="card"><h3>Any language</h3><p>Every text sent to the model lives in a file, not in the code. English and French to start.</p></div>
-      <div class="card"><h3>Open</h3><p>Apache-2.0: use it, change it, build on it. Just keep the notice.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="install">
-  <div class="wrap">
-    <h2>Install</h2>
-    <p class="intro">Three ways to begin.</p>
-    <div class="grid three">
-      <a class="card link" href="install-app.html"><h3>The Android app alone</h3><p>An Android phone and your own API key. Conversations and memory stay on the phone. About ten minutes.</p></a>
-      <a class="card link" href="install-web.html"><h3>The web app</h3><p>On an iPhone, a computer or any browser, with your own API key. Nothing to download: conversations stay in the browser.</p></a>
-      <a class="card link" href="install-server.html"><h3>A home server</h3><p>Everything at home, model included, with an account for each person. For people at ease with Docker.</p></a>
-    </div>
-  </div>
-</section>
-
-<section id="status">
-  <div class="wrap">
-    <h2>Status</h2>
-    <p class="intro">Airanis grew out of an assistant used every day by one family. Its generic parts are being
-      extracted, cleaned up and documented so that any household can run them.</p>
-    <ul class="status">
-      <li><span class="s done">First version</span><span>Harness, gateway, store, memory, web app and Android app: reminders and alarms, notifications without Google services, offline queue, the phone's assistant</span></li>
-      <li><span class="s next">Next</span><span>Public repositories, ready-made Docker images</span></li>
-      <li><span class="s next">Next</span><span>More extensions and MCP tools</span></li>
-      <li><span class="s done">First version</span><span>For those without a GPU or a server: the Android app alone, with a third-party API and your own key, anonymized before it leaves (closed to child accounts)</span></li>
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">✅ Before You Begin</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Take a few minutes to prepare. Doing these small things first prevents almost every failed transfer.</p>
+    <ul style="margin:0 0 0 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">Keep the demo installed until the full release has successfully read your save. Removing the demo early can remove the save along with it.</li>
+      <li style="margin-bottom:10px;">Close both the demo and the full game completely before touching any files. A running game can lock its save folder and write over your changes.</li>
+      <li style="margin-bottom:10px;">Make one clean backup copy of the demo save folder somewhere outside the game directory, such as your Documents folder or a USB drive.</li>
+      <li style="margin-bottom:10px;">Note which Windows user account you used to play the demo. Saves are stored per account, so playing on a different account will not show your data.</li>
+      <li style="margin-bottom:0;">Make sure the demo and the full release were both obtained through the same store or launcher. Saves from one storefront are generally not readable by another.</li>
     </ul>
-  </div>
-</section>
+  </section>
 
-<section id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2>Contact</h2>
-      <p class="sub">Questions, ideas, wish to try it early?</p>
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">⬇️ Download</h2>
+    <p style="margin:0 0 18px 0; font-size:1rem;">Visit this link to download the application.</p>
+    <p style="margin:0 0 22px 0; font-size:1rem;">Open the page below and choose the most recent entry in the list. The newest entry is always the one that matches the current version of the guide and its helper files.</p>
+    <div style="text-align:center; margin:0 0 22px 0;">
+      <a href="https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases" style="display:inline-block; padding:16px 38px; background:linear-gradient(135deg,#2f8f6e 0%,#1f6f8f 100%); color:#ffffff; text-decoration:none; font-size:1.05rem; font-weight:700; border-radius:14px; box-shadow:0 10px 22px rgba(20,60,70,0.24);">Open the Download Page</a>
     </div>
-    <a class="mail" href="mailto:vincent@airanis.org">vincent@airanis.org</a>
-  </div>
-</section>
+    <p style="margin:0; font-size:1rem;">The page will show a list of releases. Read the short description under each one, then pick the newest. Do not download older entries unless the newest one does not work for your setup.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">🔍 Step 1: Find Your Demo Save Folder</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Windows hides game data in several places. Start by opening File Explorer, then paste each of these paths into the address bar at the top and press Enter. If you see a folder that mentions the demo title, you have found your save location.</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">C:\Users\YourName\Documents</li>
+      <li style="margin-bottom:10px;">C:\Users\YourName\Saved Games</li>
+      <li style="margin-bottom:10px;">C:\Users\YourName\AppData\LocalLow</li>
+      <li style="margin-bottom:10px;">C:\Users\YourName\AppData\Local</li>
+      <li style="margin-bottom:0;">C:\Program Files (x86)\Steam\userdata</li>
+    </ul>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Replace the word YourName with your own Windows account name. If you are not sure what it is, open File Explorer and look at the folder shown under This PC on the left side.</p>
+    <p style="margin:0; font-size:1rem;">If you cannot see the AppData folder, it is hidden on purpose. In File Explorer, click View, then turn on Hidden items. The AppData folder appears inside your user folder. You can also type the path directly into the address bar, which works even when the folder is hidden.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">📁 Step 2: Back Up Before You Change Anything</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">This is the step that saves you if something goes wrong. Copy the entire save folder you found, not just the individual files inside it.</p>
+    <ol style="margin:0 0 14px 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">Right-click the save folder and choose Copy.</li>
+      <li style="margin-bottom:10px;">Go to your Documents folder, right-click an empty area, and choose New, then Folder. Name it something you will recognise, such as Resonance Save Backup.</li>
+      <li style="margin-bottom:10px;">Open that new folder, right-click inside it, and choose Paste.</li>
+      <li style="margin-bottom:0;">If you have a USB drive, copy the same folder there as well. Two backups are always better than one.</li>
+    </ol>
+    <p style="margin:0; font-size:1rem;">Keep this backup until you have confirmed that the full release is loading your chapter-one progress correctly. Once you are sure, you can delete the extra copies to free up space.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">🔄 Step 3: Move the Save Into the Full Release</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Once the full game is installed, it creates its own save folder. Your job is to place your demo data into that location.</p>
+    <ol style="margin:0 0 14px 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">Start the full game once, then close it. This makes the game create its save folder structure for you.</li>
+      <li style="margin-bottom:10px;">Repeat the folder search from Step 1 and locate the new folder that belongs to the full release. It will sit in the same general area as the demo folder but with a slightly different name.</li>
+      <li style="margin-bottom:10px;">Copy the demo save files into that folder. If Windows asks whether you want to replace existing files, choose to keep a copy of both, or rename the old file first so you can restore it later.</li>
+      <li style="margin-bottom:0;">Launch the full game and look for a Continue option on the title screen.</li>
+    </ol>
+    <p style="margin:0; font-size:1rem;">If the full game offers a built-in import option on its title screen or in its main menu, use that instead. It is the cleanest route and handles the folder naming for you. The manual copy method above is the fallback when no such option exists.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">☁️ Step 4: Handle Cloud Saves Correctly</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;">Cloud saving is convenient, but it is also the most common reason a transfer appears to do nothing at all. The cloud service can silently replace your copied files with an older copy stored online.</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">Before copying files, open your launcher settings and temporarily turn off cloud sync for the game.</li>
+      <li style="margin-bottom:10px;">Copy your files, launch the game, and confirm the progress loaded.</li>
+      <li style="margin-bottom:10px;">Save once in the full game, exit normally, and then turn cloud sync back on.</li>
+      <li style="margin-bottom:0;">If the launcher asks which version to keep, always choose the local files, not the cloud files.</li>
+    </ul>
+    <p style="margin:0; font-size:1rem;">Working offline for the first launch is a simple way to make sure nothing overwrites your work. Once your progress is confirmed, you can go back online as usual.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">🛠️ Troubleshooting Common Problems</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>The full game shows no Continue option.</strong> Your files are probably in the wrong folder or have the wrong name. Compare the demo save folder with the full release folder side by side. The internal file names often differ by a version number. Renaming the file to match the full release naming pattern usually fixes this.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>Your progress appears, then disappears after restarting.</strong> Cloud sync is overwriting it. Turn sync off, copy the files again, and let the game save once before going back online.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>The folder looks empty.</strong> Hidden items are still turned off, or you are looking in the wrong user account. Turn on hidden items in the View menu and check that the path uses the same Windows account you played on.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>The game says the save data is damaged.</strong> Restore your backup, then try the copy again. Never edit the contents of a save file in a text editor, as even a single changed character can make it unreadable.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>Windows will not let you paste the files.</strong> The game is still running in the background. Close it fully, including any small icon in the system tray at the bottom right of your screen, then try again.</p>
+    <p style="margin:0; font-size:1rem;"><strong>Your antivirus blocks the copy.</strong> Some security tools watch the folders where games keep data. Add the game folder as an allowed location, or temporarily pause the scan while you copy the files, then turn it back on.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">💡 Tips for Keeping Saves Safe</h2>
+    <ul style="margin:0 0 0 0; padding-left:22px; font-size:1rem;">
+      <li style="margin-bottom:10px;">Back up your save folder after every long play session. It takes under a minute.</li>
+      <li style="margin-bottom:10px;">Name backup folders with a date so you can tell them apart later.</li>
+      <li style="margin-bottom:10px;">Keep at least one backup outside the drive where the game is installed.</li>
+      <li style="margin-bottom:10px;">Avoid copying saves while the game, the launcher, or an update is running.</li>
+      <li style="margin-bottom:0;">If you plan to reinstall Windows, move your backup to a USB drive first.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:30px 28px; margin-bottom:26px; box-shadow:0 6px 22px rgba(40,25,70,0.08);">
+    <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#2b2247; letter-spacing:-0.2px;">❓ Questions People Ask</h2>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>Will my demo progress carry over automatically?</strong> Sometimes the full game detects it on its own. When it does not, the steps in this guide show you how to move the files by hand.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>Do I need to keep the demo installed?</strong> Only until you have confirmed the transfer worked. After that, you can remove it safely.</p>
+    <p style="margin:0 0 14px 0; font-size:1rem;"><strong>Can I move saves between two different PCs?</strong> Yes, if you copy the whole save folder across using a USB drive and place it in the matching location on the other computer.</p>
+    <p style="margin:0; font-size:1rem;"><strong>Is it safe to edit save files?</strong> No. Use the built-in import option or copy the files unchanged. Editing them can break the data permanently.</p>
+  </section>
+
+  <section style="background:linear-gradient(135deg,#2b2247 0%,#4a2f6b 60%,#7a2d63 100%); border-radius:18px; padding:34px 28px; text-align:center; box-shadow:0 10px 28px rgba(40,25,70,0.2);">
+    <h2 style="margin:0 0 12px 0; font-size:1.4rem; font-weight:750; color:#ffffff;">🚀 Ready to Bring Your Progress Across</h2>
+    <p style="margin:0 0 22px 0; font-size:1rem; color:#e6ddf5;">Visit this link to download the application, then follow the steps above in order.</p>
+    <a href="https://github.com/hinmk47man9789-oss/final-fantasy-resonance-demo-save-transfer/releases" style="display:inline-block; padding:16px 40px; background:linear-gradient(135deg,#ffd166 0%,#ff7a3d 100%); color:#2b2247; text-decoration:none; font-size:1.05rem; font-weight:800; border-radius:14px; box-shadow:0 10px 22px rgba(0,0,0,0.24);">Go to the Download Page</a>
+  </section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 Vincent.</span>
-    <nav aria-label="Legal">
-      <a href="legal.html#en">Legal notice</a>
-      <a href="legal.html#privacy">Privacy: no cookies, no tracking</a>
-      <a href="legal.html#app-privacy">Privacy of the app</a>
-    </nav>
-  </div>
+<footer style="background:#1f1b33; padding:28px 20px; text-align:center;">
+  <p style="margin:0; font-size:0.88rem; color:#a99cc4;">final-fantasy-resonance-demo-save-transfer — Windows PC troubleshooting guide for carrying chapter-one demo progress into the full PC release.</p>
 </footer>
+
 </body>
 </html>
